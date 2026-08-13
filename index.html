@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <!-- SEO Meta Tags -->
+    <title>AVARTAN — AI-Powered Smart Waste Bin for Sustainable Beaches</title>
+    <meta name="description" content="AVARTAN is an AI-powered smart waste bin designed to recognize waste, encourage responsible disposal through rewards, and foster cleaner coastal environments." />
+    <meta name="keywords" content="AVARTAN, Smart Waste Bin, AI Waste Recognition, Beach Cleanliness, Recycling Rewards, Computer Vision Waste, Sustainability Prototype" />
+    <meta name="author" content="AVARTAN Sustainability Team" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CDN fallback (ensures utility classes compile cleanly) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              ocean: {
+                950: '#030712',
+                900: '#0a192f',
+                850: '#0c2240',
+                800: '#0f2a4a',
+                700: '#1e3a5f',
+                600: '#2b5278',
+                100: '#e0f2fe',
+                50:  '#f0f9ff'
+              },
+              eco: {
+                500: '#10b981',
+                600: '#059669',
+                400: '#34d399',
+                100: '#d1fae5',
+                50:  '#ecfdf5'
+              },
+              cyanScan: {
+                400: '#22d3ee',
+                500: '#06b6d4',
+                600: '#0891b2'
+              }
+            },
+            fontFamily: {
+              sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+              display: ['"Outfit"', 'sans-serif'],
+              mono: ['"JetBrains Mono"', 'monospace']
+            }
+          }
+        }
+      }
+    </script>
+
+    <!-- Three.js + OrbitControls for 3D Bin Simulation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <!-- Canvas Confetti for Reward Celebration -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  </head>
+  <body class="bg-slate-900 text-slate-100 font-sans antialiased selection:bg-eco-500 selection:text-white overflow-x-hidden">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
