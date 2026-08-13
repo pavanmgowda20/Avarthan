@@ -37,20 +37,20 @@ export function ProductIntro() {
   ];
 
   return (
-    <section id="what-is-avartan" className="py-24 bg-slate-950 text-white relative overflow-hidden">
+    <section id="what-is-avarthan" className="py-24 bg-slate-50 text-slate-900 relative overflow-hidden">
       
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <span className="text-xs font-mono tracking-widest text-cyan-400 uppercase bg-cyan-500/10 px-4 py-1.5 rounded-full border border-cyan-500/30">
+          <span className="text-xs font-mono tracking-widest text-blue-700 uppercase bg-blue-100/80 px-4 py-1.5 rounded-full border border-blue-200 font-semibold shadow-sm">
             PRODUCT OVERVIEW
           </span>
-          <h2 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight">
-            WHAT IS AVARTAN?
+          <h2 className="text-3xl sm:text-5xl font-display font-extrabold text-blue-950 tracking-tight">
+            WHAT IS AVARTHAN?
           </h2>
-          <p className="text-base sm:text-lg text-slate-400 leading-relaxed">
-            AVARTAN is a smart waste bin concept that uses computer vision to identify the type of waste a user inserts. It provides immediate feedback through an interactive display and rewards responsible disposal with points.
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
+            AVARTHAN is a smart waste bin concept that uses computer vision to identify the type of waste a user inserts. It provides immediate feedback through an interactive display and rewards responsible disposal with points.
           </p>
         </div>
 
@@ -75,19 +75,19 @@ export function ProductIntro() {
                 onClick={() => setActiveCallout(index)}
                 className={`p-5 rounded-2xl border transition-all duration-300 cursor-pointer ${
                   activeCallout === index
-                    ? 'bg-ocean-900 border-cyan-500 shadow-lg shadow-cyan-500/10 scale-[1.02]'
-                    : 'bg-ocean-950/60 border-slate-800 hover:border-slate-700'
+                    ? 'bg-white border-blue-500 shadow-xl shadow-blue-900/10 scale-[1.02]'
+                    : 'bg-white/80 border-slate-200 hover:border-slate-300 shadow-sm'
                 }`}
               >
                 <div className="flex items-center justify-between mb-2">
                   <span className={`text-xs font-mono font-bold tracking-wider px-2.5 py-0.5 rounded-md border ${callout.badgeColor}`}>
                     {callout.title}
                   </span>
-                  <span className="text-[10px] font-mono text-slate-400">
+                  <span className="text-[10px] font-mono text-slate-500 font-semibold">
                     {callout.subtitle}
                   </span>
                 </div>
-                <p className="text-sm text-slate-300 leading-relaxed">
+                <p className="text-sm text-slate-700 leading-relaxed font-medium">
                   {callout.description}
                 </p>
               </div>

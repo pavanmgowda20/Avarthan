@@ -30,23 +30,23 @@ export function FutureVision() {
     {
       num: '06',
       title: 'CONNECTED BEACH NETWORK',
-      desc: 'Link multiple AVARTAN units across coastal shorelines to create a unified smart beach sustainability monitoring grid.'
+      desc: 'Link multiple AVARTHAN units across coastal shorelines to create a unified smart beach sustainability monitoring grid.'
     }
   ];
 
   return (
-    <section className="py-24 bg-ocean-950 text-white relative">
+    <section className="py-24 bg-white text-slate-900 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <span className="text-xs font-mono tracking-widest text-cyan-400 uppercase bg-cyan-500/10 px-4 py-1.5 rounded-full border border-cyan-500/30">
+          <span className="text-xs font-mono tracking-widest text-blue-700 uppercase bg-blue-100/80 px-4 py-1.5 rounded-full border border-blue-200 font-semibold shadow-sm">
             FUTURE ROADMAP
           </span>
-          <h2 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight">
-            WHERE AVARTAN CAN GO NEXT
+          <h2 className="text-3xl sm:text-5xl font-display font-extrabold text-blue-950 tracking-tight">
+            WHERE AVARTHAN CAN GO NEXT
           </h2>
-          <p className="text-base sm:text-lg text-slate-400 leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-medium">
             Exploring future technological expansions beyond the prototype phase.
           </p>
         </div>
@@ -56,22 +56,22 @@ export function FutureVision() {
           {roadmap.map((item) => (
             <div 
               key={item.num}
-              className="p-6 rounded-2xl bg-ocean-900/60 border border-slate-800 hover:border-cyan-500/40 transition-all duration-300 relative"
+              className="p-6 rounded-2xl bg-slate-50 border border-slate-200 hover:border-blue-500/50 shadow-sm hover:shadow-md transition-all duration-300 relative"
             >
               <div className="flex items-center justify-between mb-3">
-                <span className="text-xl font-mono font-extrabold text-cyan-400">
+                <span className="text-xl font-mono font-extrabold text-blue-600">
                   {item.num}
                 </span>
-                <span className="text-[10px] font-mono text-emerald-400 uppercase tracking-widest bg-emerald-500/10 px-2.5 py-0.5 rounded-full border border-emerald-500/20">
+                <span className="text-[10px] font-mono text-emerald-700 font-bold uppercase tracking-widest bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-300">
                   FUTURE CONCEPT
                 </span>
               </div>
 
-              <h3 className="text-lg font-bold font-display text-white mb-2">
+              <h3 className="text-lg font-bold font-display text-blue-950 mb-2">
                 {item.title}
               </h3>
 
-              <p className="text-xs text-slate-400 leading-relaxed">
+              <p className="text-xs text-slate-600 leading-relaxed font-medium">
                 {item.desc}
               </p>
             </div>

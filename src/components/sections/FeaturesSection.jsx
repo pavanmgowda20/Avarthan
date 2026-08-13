@@ -41,18 +41,18 @@ export function FeaturesSection() {
   ];
 
   return (
-    <section id="features" className="py-24 bg-slate-950 text-white relative">
+    <section id="features" className="py-24 bg-slate-50 text-slate-900 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-4 mb-16">
-          <span className="text-xs font-mono tracking-widest text-eco-400 uppercase bg-eco-500/10 px-4 py-1.5 rounded-full border border-eco-500/30">
+          <span className="text-xs font-mono tracking-widest text-blue-700 uppercase bg-blue-100/80 px-4 py-1.5 rounded-full border border-blue-200 font-semibold shadow-sm">
             KEY CAPABILITIES
           </span>
-          <h2 className="text-3xl sm:text-5xl font-display font-extrabold tracking-tight">
+          <h2 className="text-3xl sm:text-5xl font-display font-extrabold text-blue-950 tracking-tight">
             CORE PRODUCT FEATURES
           </h2>
-          <p className="text-base sm:text-lg text-slate-400 leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-600 leading-relaxed">
             Engineering hardware and software features designed for high-footfall coastal locations.
           </p>
         </div>
@@ -62,19 +62,19 @@ export function FeaturesSection() {
           {features.map((feature) => (
             <div 
               key={feature.title}
-              className="p-8 rounded-3xl bg-ocean-900/40 border border-slate-800 hover:border-cyan-500/40 transition-all duration-300 relative group overflow-hidden"
+              className="p-8 rounded-3xl bg-white border border-slate-200 hover:border-blue-500/50 shadow-sm hover:shadow-md transition-all duration-300 relative group overflow-hidden"
             >
               <div className="flex justify-between items-start mb-4">
-                <span className="text-[10px] font-mono tracking-wider px-3 py-1 rounded-full bg-slate-800 text-cyan-400 font-bold border border-slate-700">
+                <span className="text-[10px] font-mono tracking-wider px-3 py-1 rounded-full bg-blue-50 text-blue-700 font-bold border border-blue-200">
                   {feature.badge}
                 </span>
               </div>
 
-              <h3 className="text-xl font-bold font-display text-white mb-3 group-hover:text-cyan-300 transition-colors">
+              <h3 className="text-xl font-bold font-display text-blue-950 mb-3 group-hover:text-blue-600 transition-colors">
                 {feature.title}
               </h3>
 
-              <p className="text-sm text-slate-400 leading-relaxed font-normal">
+              <p className="text-sm text-slate-600 leading-relaxed font-normal">
                 {feature.description}
               </p>
             </div>
